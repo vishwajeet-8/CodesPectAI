@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.*
+.jolli
+.agents
+.windsurf
+.claude
+.codespect-githubapp-private-key.pem
+worker.txt
+
+/src/generated/prisma
