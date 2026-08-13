@@ -1,4 +1,4 @@
-import getHealth from "./health.controllers";
+import getHealth from "./health.controllers.js";
 import { Router } from "express";
 
 const router = Router();
